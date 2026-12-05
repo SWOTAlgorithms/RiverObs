@@ -2207,7 +2207,7 @@ class SWOTRiverEstimator(SWOTL2):
                             ss_opt[mask_opt][0]-ss_opt[mask_opt][-1])
                     reach_stats['height'] = (
                             np.mean(hh_opt[mask_opt]) + reach_stats['slope']
-                            * np.mean(ss_opt) - np.mean(ss_opt[mask_opt])
+                            * (np.mean(ss_opt) - np.mean(ss_opt[mask_opt]))
                     )
                     reach_stats['slope_r_u'] = np.sqrt(np.sum(
                         wse_r_u_opt[mask_opt]**2)) / len(wse_r_u_opt[mask_opt])
